@@ -161,6 +161,7 @@ echo $userpassword | sudo -S curl -o ~/.config/hypr/backgrounds/49.mp4 -L https:
 echo $userpassword | sudo -S curl -o ~/.config/hypr/backgrounds/50.mp4 -L https://motionbgs.com/dl/hd/10431
 echo $userpassword | sudo -S curl -o ~/.config/hypr/backgrounds/51.mp4 -L https://motionbgs.com/dl/hd/9430
 echo $userpassword | sudo -S curl -o ~/.config/hypr/backgrounds/52.mp4 -L https://motionbgs.com/dl/hd/4564
+echo $userpassword | sudo -S curl -o ~/.config/hypr/backgrounds/53.mp4 -L https://motionbgs.com/dl/4k/7681
 
 # HyprIdle configuration
 echo "HyprIDLE configuration"
