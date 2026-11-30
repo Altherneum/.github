@@ -155,25 +155,32 @@
         },
         "CustomRPC": {
             "enabled": true,
-            "type": 0,
-            "appName": "🐧 Arch Linux",
-            "details": "Hyprland, Wayland",
-            "state": "",
-            "partySize": 0,
-            "partyMaxSize": 0,
-            "buttonOneText": "Contact",
-            "buttonOneURL": "https://doc.altherneum.fr/admin/contact",
-            "timestampMode": 3,
-            "startTime": 1,
-            "endTime": 999999999999999,
-            "imageBig": "",
-            "imageBigTooltip": "",
-            "imageBigURL": "",
-            "imageSmall": "",
-            "detailsURL": "",
-            "buttonTwoText": "My Arch",
-            "buttonTwoURL": "https://myarch.altherneum.fr/",
-            "appID": "0000000000000001"
+            "enablePresence": true,
+            "profiles": [
+                {
+                    "appID": "",
+                    "appName": "🐧 Arch Linux",
+                    "details": "Hyprland, Wayland",
+                    "detailsURL": "",
+                    "state": "",
+                    "type": 0,
+                    "timestampMode": 3,
+                    "startTime": 1,
+                    "endTime": 999999999999999,
+                    "imageBig": "https://doc.altherneum.fr/src/assets/gif/small.gif",
+                    "imageBigURL": "https://doc.altherneum.fr/",
+                    "imageBigTooltip": "",
+                    "imageSmall": "",
+                    "buttonOneText": "Contact",
+                    "buttonOneURL": "https://doc.altherneum.fr/admin/contact",
+                    "buttonTwoText": "My Arch",
+                    "buttonTwoURL": "https://myarch.altherneum.fr/",
+                    "partySize": 0,
+                    "partyMaxSize": 0,
+                    "id": "default",
+                    "label": "🐧 Arch Linux"
+                }
+            ]
         },
         "Dearrow": {
             "enabled": false
