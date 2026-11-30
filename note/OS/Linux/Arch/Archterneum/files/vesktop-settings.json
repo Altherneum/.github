@@ -62,7 +62,10 @@
             "enabled": false
         },
         "AnonymiseFileNames": {
-            "enabled": true
+            "enabled": true,
+            "anonymiseByDefault": true,
+            "method": 0,
+            "randomisedLength": 7
         },
         "AppleMusicRichPresence": {
             "enabled": false
@@ -78,7 +81,9 @@
             "closeAllHomeButton": false,
             "closeAllFolders": false,
             "forceOpen": false,
-            "sidebarAnim": true
+            "sidebarAnim": true,
+            "closeServerFolder": false,
+            "closeOthers": false
         },
         "BetterGifAltText": {
             "enabled": false
@@ -109,7 +114,8 @@
             "enabled": false
         },
         "CallTimer": {
-            "enabled": true
+            "enabled": true,
+            "format": "stopwatch"
         },
         "CharacterCounter": {
             "enabled": false
@@ -197,9 +203,6 @@
         "Experiments": {
             "enabled": false
         },
-        "ExpressionCloner": {
-            "enabled": false
-        },
         "F8Break": {
             "enabled": false
         },
@@ -210,7 +213,11 @@
             "enableEmojiBypass": true,
             "transformEmojis": true,
             "transformStickers": true,
-            "transformCompoundSentence": false
+            "transformCompoundSentence": false,
+            "emojiSize": 48,
+            "hyperLinkText": "{{NAME}}",
+            "useHyperLinks": true,
+            "disableEmbedPermissionCheck": false
         },
         "FakeProfileThemes": {
             "enabled": false
@@ -317,7 +324,8 @@
             "ignoreSelf": true,
             "ignoreUsers": "",
             "ignoreChannels": "",
-            "ignoreGuilds": ""
+            "ignoreGuilds": "",
+            "logDeletedAttachments": true
         },
         "MoreQuickReactions": {
             "enabled": false
@@ -453,7 +461,8 @@
             "enabled": false
         },
         "SendTimestamps": {
-            "enabled": true
+            "enabled": true,
+            "replaceMessageContents": true
         },
         "ServerInfo": {
             "enabled": true
@@ -485,7 +494,8 @@
             "enabled": false
         },
         "ShowTimeoutDuration": {
-            "enabled": true
+            "enabled": true,
+            "displayStyle": "ssalggnikool"
         },
         "SilentMessageToggle": {
             "enabled": true
@@ -493,7 +503,9 @@
         "SilentTyping": {
             "enabled": true,
             "isEnabled": true,
-            "showIcon": false
+            "showIcon": false,
+            "contextMenu": true,
+            "showTypingIn": ""
         },
         "SortFriendRequests": {
             "enabled": false
@@ -529,7 +541,13 @@
         },
         "Translate": {
             "enabled": true,
-            "autoTranslate": false
+            "autoTranslate": false,
+            "service": "google",
+            "receivedInput": "auto",
+            "receivedOutput": "fr",
+            "showAutoTranslateTooltip": true,
+            "sentInput": "auto",
+            "sentOutput": "en"
         },
         "TypingIndicator": {
             "enabled": false
@@ -579,7 +597,9 @@
         "ViewRaw": {
             "enabled": true,
             "clickMethod": "Left",
-            "messageContextMenu": false
+            "messageContextMenu": false,
+            "stripSensitiveData": true,
+            "sortKeys": true
         },
         "VoiceDownload": {
             "enabled": true
@@ -596,10 +616,12 @@
             "overrideCommonKeybinds": true
         },
         "WebScreenShareFixes": {
-            "enabled": true
+            "enabled": true,
+            "betterCodecs": false
         },
         "WhoReacted": {
-            "enabled": true
+            "enabled": true,
+            "clickableAvatars": true
         },
         "XSOverlay": {
             "enabled": false
@@ -612,7 +634,8 @@
         },
         "NoTrack": {
             "enabled": true,
-            "disableAnalytics": true
+            "disableAnalytics": true,
+            "allowBadgeTracking": true
         },
         "Settings": {
             "enabled": true,
@@ -623,9 +646,6 @@
             "enabled": false
         },
         "CustomCommands": {
-            "enabled": false
-        },
-        "TenorGifSearch": {
             "enabled": false
         },
         "ConcatenatedComponentExtractor": {
@@ -645,6 +665,39 @@
         },
         "WebContextMenus": {
             "enabled": true
+        },
+        "AddAttachments": {
+            "enabled": false
+        },
+        "FixDiscordCss": {
+            "enabled": true
+        },
+        "GifProviderSwitcher": {
+            "enabled": false
+        },
+        "ExpressionManager": {
+            "enabled": false
+        },
+        "BetterYouTubeEmbeds": {
+            "enabled": true
+        },
+        "BetterSearch": {
+            "enabled": false
+        },
+        "DirectFileDownload": {
+            "enabled": false
+        },
+        "EditUsers": {
+            "enabled": false
+        },
+        "JumpToTop": {
+            "enabled": false
+        },
+        "MutedServersActivityBadge": {
+            "enabled": false
+        },
+        "VesktopPatches": {
+            "enabled": true
         }
     },
     "uiElements": {
@@ -661,6 +714,8 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1787249193360
-    }
+        "settingsSyncVersion": 1796029124656
+    },
+    "nativeTitleBar": false,
+    "disableBackgroundOptimization": true
 }
