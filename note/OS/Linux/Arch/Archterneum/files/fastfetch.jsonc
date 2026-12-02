@@ -109,7 +109,8 @@
         },
         {
             "type": "monitor",
-            "key": " └  ",
+            // Deux écrans : ├ pour le premier, └ pour le dernier
+            "key": "lua:local a=...; return (a.index==1 and ' ├ ' or ' └ ')..a.icon..' '",
             "keyColor": "1",
         },
         "break",
