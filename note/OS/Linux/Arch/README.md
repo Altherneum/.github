@@ -81,4 +81,4 @@ https://github.com/user-attachments/assets/d8b102f6-e232-40ce-9109-f0a3ff55c70a
 ![Arch vencord](https://raw.githubusercontent.com/Altherneum/.github/refs/heads/main/note/assets/images/arch-vencord.png)
 ### Waybar
 ![Arch waybar](https://raw.githubusercontent.com/Altherneum/.github/refs/heads/main/note/assets/images/arch-waybar.png)
-![Arch waybar 2]([note/assets/images/](https://raw.githubusercontent.com/Altherneum/.github/refs/heads/main/note/assets/images/2026-09-06-222618_hyprshot.png)
+![Arch waybar 2](https://raw.githubusercontent.com/Altherneum/.github/refs/heads/main/note/assets/images/2026-09-06-222618_hyprshot.png)
