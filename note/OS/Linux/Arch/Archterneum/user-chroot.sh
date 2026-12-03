@@ -201,10 +201,11 @@ xfconf-query -c xfce4-terminal --create -p /color-use-theme --type bool -s "fals
 xfconf-query -c xfce4-terminal --create -p /color-cursor-use-default --type bool -s "true"
 xfconf-query -c xfce4-terminal --create -p /background-mode --type string -s "TERMINAL_BACKGROUND_TRANSPARENT"
 xfconf-query -c xfce4-terminal --create -p /background-darkness --type double -s "0.5"
-xfconf-query -c xfce4-terminal --create -p /font-name --type string -s "Monospace 12"
+xfconf-query -c xfce4-terminal --create -p /font-name --type string -s "Monospace Bold 18"
 xfconf-query -c xfce4-terminal --create -p /font-use-system --type bool -s "false"
 xfconf-query -c xfce4-terminal --create -p /color-foreground --type string -s "#ffffff"
 xfconf-query -c xfce4-terminal --create -p /color-background --type string -s "#000000000000"
+xfconf-query -c xfce4-terminal -p /background-darkness -t double -s 0.5
 xfconf-query -c xfce4-terminal --create -p /misc-cursor-shape --type string -s "TERMINAL_CURSOR_SHAPE_IBEAM"
 ## GTK transparent theme ; Thunar, Pavucontrol
 echo $userpassword | sudo -S curl -o /home/$username/.config/gtk-3.0/gtk.css https://raw.githubusercontent.com/Altherneum/.github/refs/heads/main/note/OS/Linux/Arch/Archterneum/files/gtk-3.css
@@ -221,6 +222,10 @@ echo $userpassword | sudo -S cp -a /home/'$username'/.config/gtk-3.0/ /home/'$us
 echo "FastFetch & user PS1"
 eval "$sleepcmd"
 echo "fastfetch" >> ~/.bashrc
+
+echo "echo" >> ~/.bashrc
+echo "uname -smr" >> ~/.bashrc
+echo "uptime" >> ~/.bashrc
 echo "PS1='\n\[\e[1m\]\[\e[0m\] \[\e[1;2;4m\]\D{%a %d %b %Y}\[\e[0m\] \[\e[1m\]\011󰅐\[\e[0m\] \[\e[1m\]\t\[\e[0m\] \[\e[1m\]\011\[\e[0m\] \[\e[2m\]\u\[\e[0m\]@\[\e[2m\]\H\[\e[0m\] \[\e[1m\]\011\[\e[0m\] \[\e[1m\]\w\n\[\e[0m\] \[\e[1;2;4m\]History\[\e[0m\] \[\e[2m\]n°\[\e[1m\]\!\[\e[0m\] \[\e[1;2m\]=[\[\e[0;1;5m\]\\$\[\e[25;2m\]]>\[\e[0m\] '" >> ~/.bashrc
 ## fastfetch configuration file
 echo "FastFetch configuration"
