@@ -248,6 +248,20 @@ hl.window_rule({
     center = true,
 })
 
+-- Ignore les requêtes de position X11 des fenêtres XWayland sans classe
+-- (ex: Minecraft Launcher, fenêtre de log) qui restaurent leur géométrie
+-- après le map et atterrissent hors écran à cause du décalage XWayland
+hl.window_rule({
+    name = "xwayland-restore-fix",
+    match = {
+        class = "^$",
+        xwayland = true,
+    },
+    float = true,
+    center = true,
+    suppress_event = "x11configurerequest",
+})
+
 hl.layer_rule({
     match = { namespace = "rofi" },
     blur = true,
