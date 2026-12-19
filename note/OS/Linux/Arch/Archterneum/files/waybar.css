@@ -139,8 +139,13 @@ menu {
     color: #ffffff;
 }
 
-menuitem, menu {
+menuitem, menu,
+window.popup decoration {
     border-radius: 15px;
+}
+
+window.popup decoration {
+    box-shadow: 0 0 0 2px #3a3a3a;
 }
 
 #window {
