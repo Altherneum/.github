@@ -40,7 +40,7 @@ Liste plus complète du virtualHost Apache [doc.altherneum.fr /github /server #D
 ](https://doc.altherneum.fr/github/server#DNS-routing)
 ## URL publiques
 - [Altherneum.fr](https://Altherneum.fr)
-- [doc.Altherneum.fr](https://doc.Altherneum.fr) | [/discord](https://doc.Altherneum.fr/discord)
+- [doc.Altherneum.fr](https://doc.Altherneum.fr) | [/discord](https://discord.altherneum.fr)
 - [mc.Altherneum.fr](https://mc.Altherneum.fr)
 ## URL privés
 - [github.com/Altherneum](https://github.com/Altherneum)
@@ -85,7 +85,7 @@ Liste plus complète du virtualHost Apache [doc.altherneum.fr /github /server #D
 - [Commits .github](https://github.com/Altherneum/.github/commits/main) | [Commits plugin](https://github.com/Altherneum/plugin/commits/main) | [Commits bot](https://github.com/Altherneum/bot/commits/main) | [Commits server](https://github.com/Altherneum/server/commits/main) | [Commits resourcePack](https://github.com/Altherneum/resourcePack/commits/main) | [Commits Altherneum.github.io](https://github.com/Altherneum/Altherneum.github.io/commits/main)
 
 # Liens
-- [Discord](https://doc.Altherneum.fr/discord) | [Support](https://doc.Altherneum.fr/github/support.html) | [Sécurité](https://doc.Altherneum.fr/github/security.html)
+- [Discord](https://discord.altherneum.fr) | [Support](https://doc.Altherneum.fr/github/support.html) | [Sécurité](https://doc.Altherneum.fr/github/security.html)
 - [Issue template](https://github.com/Altherneum/.github/tree/main/.github/ISSUE_TEMPLATE) | [Issues](https://doc.Altherneum.fr/github/issues.html)
 - [Code of conduct](https://doc.Altherneum.fr/github/code_of_conduct.html) | [License](https://doc.Altherneum.fr/github/license.html)
 - [Contribution](https://doc.Altherneum.fr/github/contribuer.html)

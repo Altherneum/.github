@@ -2,7 +2,7 @@
 ## E-mail
 - [contact@altherneum.fr](mailto:contact@altherneum.fr?subject=[SUPPORT])
 ## Discord
-- [doc.Altherneum.fr/discord](https://doc.Altherneum.fr/discord)
+- [discord.altherneum.fr](https://discord.altherneum.fr)
   - [Contact](https://doc.Altherneum.fr/admin/contact) du fondateur
 
 # Support en cours
